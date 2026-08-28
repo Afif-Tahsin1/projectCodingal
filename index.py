@@ -9,7 +9,7 @@ file = open("animal.txt", "r")
 print("===About 2 animals from animal.txt===")
 content = file.read()
 print(content)
-
+ 
 print("part-3")
 file = open("animal.txt", "a")
 dog = "3. The dog (Canis familiaris or Canis lupus familiaris) is a domesticated descendant of wolves. Also called the domestic dog.\n"
