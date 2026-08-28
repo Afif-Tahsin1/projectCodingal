@@ -13,7 +13,7 @@ print(content)
 print("part-3")
 file = open("animal.txt", "a")
 dog = "3. The dog (Canis familiaris or Canis lupus familiaris) is a domesticated descendant of wolves. Also called the domestic dog.\n"
-cat = "4. The cat (Felis catus), also called domestic cat and house cat, is a small domesticated carnivorous mammal.\n"
+cat = "4. The cat (Felis catus), also called domestic cat and house cat, is a small domesticated carnivorous mammal.\n "
 file.write(dog)
 file.write(cat)
 print("Successfully appended other animals to animal.txt!\n")
